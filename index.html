@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Today in PR 🇵🇷</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+
+</head>
+<body>
+
+<div class="app">
+
+<header>
+<h1>🇵🇷 Today in PR</h1>
+<p id="date"></p>
+</header>
+
+<section class="card weather">
+<h2>Weather</h2>
+<div id="weather">Loading...</div>
+</section>
+
+<section class="card photo">
+<h2>Photo of the Day</h2>
+<img id="photo" />
+</section>
+
+<section class="card news">
+<h2>Headlines</h2>
+<ul id="news"></ul>
+</section>
+
+<section class="card recipe">
+<h2>Recipe of the Day</h2>
+<div id="recipe"></div>
+</section>
+
+<section class="card radio">
+
+<section class="card radio">
+<h2>📻 Live from Puerto Rico</h2>
+
+<select id="station">
+<option value="">Select Station</option>
+
+<option value="https://stream-153.zeno.fm/0r0xa792kwzuv">
+La Mega Puerto Rico
+</option>
+
+<option value="https://stream.zeno.fm/4wqre23s6tzuv">
+Puerto Rico Hits
+</option>
+
+<option value="https://stream.zeno.fm/f3v7nqkzra0uv">
+Reggaeton Puerto Rico
+</option>
+
+<option value="https://stream.zeno.fm/8r9r0a1t1tzuv">
+Salsa Puerto Rico
+</option>
+
+</select>
+
+<audio id="radioPlayer" controls></audio>
+
+</section>
+
+<section class="card music">
+<h2>🎵 Trending in Puerto Rico</h2>
+<ul id="music"></ul>
+</section>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
